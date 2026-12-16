@@ -1,0 +1,712 @@
+<!DOCTYPE html><html lang="vi" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NHẬT QUANG — Trang chủ Mobile</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#102A35',
+        'energy-blue': '#2878A5',
+        'solar-green': '#8BAF69',
+        'warm-white': '#F6F7F3',
+        'graphite': '#303A3E',
+        'solar-yellow': '#E9B84D',
+        'primary': '#2878A5',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E0F4FF',
+        'on-primary-container': '#001E2F',
+        'secondary': '#102A35',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#1A333F',
+        'on-secondary-container': '#CCE6F5',
+        'tertiary': '#8BAF69',
+        'on-tertiary': '#0D2000',
+        'surface': '#F6F7F3',
+        'on-surface': '#102A35',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFF1EC',
+        'surface-container': '#E6E9E2',
+        'surface-container-high': '#DCE0D8',
+        'on-surface-variant': '#303A3E',
+        'surface-dark': '#102A35',
+        'on-surface-dark': '#F6F7F3',
+        'surface-dark-elevated': '#1A333F',
+        'on-surface-dark-muted': '#B0CAD9',
+        'outline': '#697377',
+        'outline-variant': '#C2C7CB',
+        'outline-dark': '#324A56',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '72px',
+        'section-lg': '96px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Be Vietnam Pro"', 'sans-serif'],
+        'body': ['"Be Vietnam Pro"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '300ms',
+        'section-reveal': '500ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'section-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'section-reveal': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    @keyframes energyFlow {
+      to { stroke-dashoffset: -32; }
+    }
+    .energy-line {
+      stroke-dasharray: 8 8;
+      animation: energyFlow 1.8s linear infinite;
+    }
+
+    @keyframes pulseNode {
+      0%, 100% { transform: scale(1); opacity: 0.9; }
+      50% { transform: scale(1.25); opacity: 0.4; }
+    }
+    .pulse-node {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseNode 2.4s ease-in-out infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .energy-line, .pulse-node { animation: none !important; }
+      .mobile-drawer-panel { transition: none !important; }
+    }
+
+    .mobile-drawer-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      opacity: 0;
+      visibility: hidden;
+      transition: grid-template-rows 0.34s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.26s ease, visibility 0.34s;
+    }
+    .mobile-drawer-panel.is-open {
+      grid-template-rows: 1fr;
+      opacity: 1;
+      visibility: visible;
+    }
+    .mobile-drawer-inner {
+      overflow: hidden;
+    }
+    .no-scrollbar {
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+  
+    .btn-energy {
+      position: relative;
+      overflow: hidden;
+      isolation: isolate;
+    }
+    .btn-energy::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(110deg, transparent 20%, rgba(233, 184, 77, 0.22) 50%, transparent 80%);
+      transform: translateX(-120%);
+      transition: transform 0.55s cubic-bezier(0.2, 0, 0, 1);
+      z-index: 0;
+      pointer-events: none;
+    }
+    .btn-energy:hover::before {
+      transform: translateX(120%);
+    }
+    .btn-energy .btn-circuit-line {
+      stroke-dasharray: 180;
+      stroke-dashoffset: 180;
+      transition: stroke-dashoffset 0.45s cubic-bezier(0.2, 0, 0, 1), opacity 0.25s ease;
+      opacity: 0;
+    }
+    .btn-energy .btn-circuit-node {
+      opacity: 0;
+      transition: opacity 0.25s ease 0.18s;
+    }
+    .btn-energy:hover .btn-circuit-line {
+      stroke-dashoffset: 0;
+      opacity: 1;
+    }
+    .btn-energy:hover .btn-circuit-node {
+      opacity: 1;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .btn-energy::before,
+      .btn-energy .btn-circuit-line,
+      .btn-energy .btn-circuit-node {
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-energy-blue selection:text-on-primary">
+
+  <!-- SECTION 01 — MOBILE HEADER -->
+  <header class="sticky top-0 z-50 bg-deep-navy/95 backdrop-blur-md text-on-secondary border-b border-outline-dark">
+    <div class="px-page-margin h-16 flex items-center justify-between">
+      <a href="#trang-chu" class="flex items-center gap-gutter-sm">
+        <svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true" class="shrink-0">
+          <rect x="2" y="2" width="11" height="11" rx="1.5" fill="#E9B84D"></rect>
+          <rect x="15" y="2" width="11" height="11" rx="1.5" fill="#2878A5"></rect>
+          <rect x="2" y="15" width="11" height="11" rx="1.5" fill="#2878A5"></rect>
+          <rect x="15" y="15" width="11" height="11" rx="1.5" fill="#F6F7F3"></rect>
+        </svg>
+        <span data-design-text-token="title-md" class="font-headline text-title-md">NHẬT QUANG</span>
+      </a>
+
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../lien-he/LienHeMobile.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="px-3.5 py-2 rounded bg-primary text-on-primary font-label text-label-md hover:bg-primary/90 transition-colors duration-state-change">
+          <span data-design-text-token="label-md">Liên hệ</span>
+        </a>
+        <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Mở menu điều hướng" aria-expanded="false" aria-controls="mobile-drawer" class="w-10 h-10 rounded border border-outline-dark flex items-center justify-center text-on-secondary hover:border-energy-blue transition-colors duration-state-change">
+          <span id="mobile-menu-icon" class="material-symbols-outlined text-title-lg transition-transform duration-300" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer-panel bg-surface-dark-elevated border-t border-energy-blue/30" aria-hidden="true">
+      <div class="mobile-drawer-inner">
+        <nav aria-label="Menu di động" class="px-page-margin py-gutter-md flex flex-col">
+          <a href="#trang-chu" class="mobile-nav-link flex items-center justify-between py-3 px-3 rounded-md bg-energy-blue/15 border-l-2 border-energy-blue text-solar-yellow font-label text-label-lg">
+            <span class="flex items-center gap-3">
+              <span class="font-label text-label-sm text-energy-blue tabular-nums">01</span>
+              <span>Trang chủ</span>
+            </span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+          <a href="../ve-chung-toi/VeChungToiMobile.html" class="mobile-nav-link flex items-center justify-between py-3 px-3 border-b border-on-secondary/10 text-on-secondary hover:text-solar-yellow font-label text-label-lg transition-colors">
+            <span class="flex items-center gap-3">
+              <span class="font-label text-label-sm text-on-surface-dark-muted tabular-nums">02</span>
+              <span>Về chúng tôi</span>
+            </span>
+            <span class="material-symbols-outlined text-title-md text-on-surface-dark-muted" aria-hidden="true">chevron_right</span>
+          </a>
+          <a href="../giai-phap/GiaiPhapMobile.html" class="mobile-nav-link flex items-center justify-between py-3 px-3 border-b border-on-secondary/10 text-on-secondary hover:text-solar-yellow font-label text-label-lg transition-colors">
+            <span class="flex items-center gap-3">
+              <span class="font-label text-label-sm text-on-surface-dark-muted tabular-nums">03</span>
+              <span>Giải pháp</span>
+            </span>
+            <span class="material-symbols-outlined text-title-md text-on-surface-dark-muted" aria-hidden="true">chevron_right</span>
+          </a>
+          <a href="../du-an/DuAnMobile.html" class="mobile-nav-link flex items-center justify-between py-3 px-3 border-b border-on-secondary/10 text-on-secondary hover:text-solar-yellow font-label text-label-lg transition-colors">
+            <span class="flex items-center gap-3">
+              <span class="font-label text-label-sm text-on-surface-dark-muted tabular-nums">04</span>
+              <span>Dự án</span>
+            </span>
+            <span class="material-symbols-outlined text-title-md text-on-surface-dark-muted" aria-hidden="true">chevron_right</span>
+          </a>
+          <a href="../tin-tuc/TinTucMobile.html" class="mobile-nav-link flex items-center justify-between py-3 px-3 text-on-secondary hover:text-solar-yellow font-label text-label-lg transition-colors">
+            <span class="flex items-center gap-3">
+              <span class="font-label text-label-sm text-on-surface-dark-muted tabular-nums">05</span>
+              <span>Tin tức</span>
+            </span>
+            <span class="material-symbols-outlined text-title-md text-on-surface-dark-muted" aria-hidden="true">chevron_right</span>
+          </a>
+        </nav>
+        <div class="px-page-margin py-3 bg-deep-navy/70 border-t border-outline-dark flex items-center justify-between text-body-sm text-on-surface-dark-muted">
+          <span>Hotline: 1900 0000</span>
+          <a href="../lien-he/LienHeMobile.html" class="text-solar-yellow font-label text-label-md">Nhận tư vấn →</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="min-h-[884px]" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- SECTION 02 — HERO (MOBILE) -->
+    <section id="trang-chu" class="relative bg-deep-navy text-on-secondary overflow-hidden">
+      <div class="relative aspect-[4/3]">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCkXqleUeZduRwEYqqkSC-umFkpOw186AZo-9W9bc3bNblJVq43lv-KQ7IGbHOlmqlVJacGWDoJisW6C0adh-c4VhLel-PzrBortaHLvw_HpC_xB2mcnNhG0j0raMjlMOOVRB5HQc9kiaGiqc9o3SNKig_WW7IdNjdTDXCYQLhbceTPbELD0NzX_DDb7DE2xs1ygwEU6z02gwxTM3uEpE_pv4ABOGiQGUdgSgscXD_-dHR4XdmsjjR8PiYQ1yx_7MXI6w" alt="Hệ thống điện mặt trời Nhật Quang" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-t from-deep-navy via-deep-navy/40 to-transparent"></div>
+        <svg class="pointer-events-none absolute inset-0 w-full h-full opacity-75" viewBox="0 0 390 292" fill="none" aria-hidden="true">
+          <path d="M24 24 H132 L156 48 H260" stroke="#2878A5" stroke-width="1" class="energy-line"></path>
+          <path d="M366 90 H290 L264 116 H180" stroke="#E9B84D" stroke-width="1" class="energy-line"></path>
+          <circle cx="260" cy="48" r="3" fill="#2878A5" class="pulse-node"></circle>
+          <circle cx="180" cy="116" r="3" fill="#E9B84D" class="pulse-node"></circle>
+        </svg>
+      </div>
+
+      <div class="px-page-margin pb-section-sm -mt-8 relative z-10 flex flex-col gap-gutter-md">
+        <h1 data-design-text-token="display-lg-mobile" class="w-full font-display text-display-lg-mobile text-on-secondary">
+          Năng lượng sạch. Kiến tạo tương lai bền vững.
+        </h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-dark-muted text-pretty">
+          Giải pháp điện mặt trời thông minh cho ngôi nhà hiện đại và doanh nghiệp Việt Nam.
+        </p>
+        <div class="flex flex-col gap-gutter-sm pt-gutter-xs">
+          <a href="#giai-phap" class="btn-energy w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded bg-primary text-on-primary font-label">
+            <span class="relative z-10" data-design-text-token="label-lg">Khám phá giải pháp</span>
+            <span class="relative z-10 material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          <svg class="pointer-events-none absolute inset-0 w-full h-full z-10" viewBox="0 0 200 48" fill="none" preserveAspectRatio="none" aria-hidden="true"><path d="M2 10 L10 2 H188 L198 12" stroke="#E9B84D" stroke-width="1.5" vector-effect="non-scaling-stroke" class="btn-circuit-line"></path><path d="M198 38 L190 46 H12 L2 36" stroke="#2878A5" stroke-width="1.5" vector-effect="non-scaling-stroke" class="btn-circuit-line"></path><circle cx="198" cy="12" r="2.2" fill="#E9B84D" class="btn-circuit-node"></circle><circle cx="2" cy="36" r="2.2" fill="#2878A5" class="btn-circuit-node"></circle></svg>
+        </a>
+          <a href="../lien-he/LienHeMobile.html" class="btn-energy w-full inline-flex items-center justify-center px-gutter-lg py-3.5 rounded border border-on-secondary/40 text-on-secondary font-label">
+            <span class="relative z-10" data-design-text-token="label-lg">Nhận tư vấn miễn phí</span>
+          <svg class="pointer-events-none absolute inset-0 w-full h-full z-10" viewBox="0 0 200 48" fill="none" preserveAspectRatio="none" aria-hidden="true"><path d="M2 10 L10 2 H188 L198 12" stroke="#E9B84D" stroke-width="1.5" vector-effect="non-scaling-stroke" class="btn-circuit-line"></path><path d="M198 38 L190 46 H12 L2 36" stroke="#2878A5" stroke-width="1.5" vector-effect="non-scaling-stroke" class="btn-circuit-line"></path><circle cx="198" cy="12" r="2.2" fill="#E9B84D" class="btn-circuit-node"></circle><circle cx="2" cy="36" r="2.2" fill="#2878A5" class="btn-circuit-node"></circle></svg>
+        </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03 — TRUST & CAPABILITIES (CARDLESS) -->
+    <section class="bg-surface px-page-margin py-section-sm border-b border-outline-variant">
+      <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-deep-navy mb-2">
+        Năng lực tạo nên niềm tin.
+      </h2>
+      <p class="font-body text-body-sm text-on-surface-variant mb-gutter-md">Số liệu minh họa phục vụ bản thiết kế mẫu.</p>
+      <div class="grid grid-cols-2 gap-gutter-md pt-gutter-md border-t border-outline-variant">
+        <div>
+          <p class="font-display text-display-md-mobile text-deep-navy tabular-nums">85+</p>
+          <p class="font-body text-body-sm text-on-surface-variant text-balance">Công trình đã triển khai</p>
+        </div>
+        <div>
+          <p class="font-display text-display-md-mobile text-energy-blue tabular-nums">4,2 MWp</p>
+          <p class="font-body text-body-sm text-on-surface-variant text-balance">Tổng công suất lắp đặt</p>
+        </div>
+        <div>
+          <p class="font-display text-display-md-mobile text-deep-navy tabular-nums">6+</p>
+          <p class="font-body text-body-sm text-on-surface-variant">Năm kinh nghiệm</p>
+        </div>
+        <div>
+          <p class="font-display text-display-md-mobile text-deep-navy tabular-nums">70+</p>
+          <p class="font-body text-body-sm text-on-surface-variant">Khách hàng đồng hành</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04 — OUR SOLUTIONS (PHOTO-DOMINANT) -->
+    <section id="giai-phap" class="bg-surface px-page-margin py-section-sm flex flex-col gap-gutter-lg">
+      <div>
+        <h2 data-design-text-token="display-md-mobile" class="font-display text-display-md-mobile text-deep-navy mb-1">
+          Giải pháp năng lượng cho mọi quy mô.
+        </h2>
+        <p class="font-body text-body-sm text-on-surface-variant">Thiết kế tối ưu cho gia đình và doanh nghiệp.</p>
+      </div>
+
+      <article class="flex flex-col gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBe9pgs98g4mX3FQnOBOEd5g1RjWau1A6uhWx52ZIFrzN5kcpgmDhkG1DJVU5DX9aZkr_5n5ClsuZU2NHCVTWSzfJw7IMRrCXMshHod_nFVn5LPCeHCMQBPoKkRlX-lUX7bxwvo2ovYYmemObwx4zbs_GOr38Z3IHxqg0H6XUjhtw_vRyUs_CBKj0vyzuBS1Bc4OFSNPOW7ofqxTh5_gekPRyJLWhpZUxABwxxvdPTKhXyVxTeH-9hsWe0XYF_Otw" alt="Điện mặt trời hộ gia đình" class="w-full aspect-[4/3] object-cover rounded-md">
+        <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-deep-navy pt-1">Điện mặt trời hộ gia đình</h3>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Chủ động nguồn năng lượng, tối ưu chi phí điện và nâng tầm tiện nghi sống.</p>
+        <a href="../giai-phap/GiaiPhapMobile.html" class="inline-flex items-center gap-1 text-energy-blue font-label text-label-md">
+          <span>Khám phá giải pháp</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </a>
+      </article>
+
+      <article class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-outline-variant">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrA0g0H9w3cr34ML05cSvxafjShRlOXsLbc3j7yoN38RUWf27pPyWOsAPzx2RSq3wHdl1C8HKrY2yi1HfeIPCC4tznSZEA7-L0Snq2AvBdZb55OG_kyQa4OL_Ayudle6xMlQ7c2mJdeCpE-gx8Gmd-3iSMGD0OsMqOCiI7Dc-i-sXKzscT9CawZzTBdbb0BwhPDZWiTteUEqxzVnUW5ekEE4cNk8qfsVaf-VT8dldbCYwdM3dfq7Zk3YfYBwQPZE" alt="Điện mặt trời doanh nghiệp" class="w-full aspect-[4/3] object-cover rounded-md">
+        <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-deep-navy pt-1">Điện mặt trời doanh nghiệp</h3>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Giải pháp năng lượng hiệu quả cho nhà xưởng, kho vận và công trình thương mại.</p>
+        <a href="../giai-phap/GiaiPhapMobile.html" class="inline-flex items-center gap-1 text-energy-blue font-label text-label-md">
+          <span>Khám phá giải pháp</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </a>
+      </article>
+    </section>
+
+    <!-- SECTION 05 — TECHNOLOGY (CARDLESS ON DEEP NAVY + PHOTO) -->
+    <section id="cong-nghe" class="bg-deep-navy text-on-secondary px-page-margin py-section-sm">
+      <h2 data-design-text-token="display-md-mobile" class="font-display text-display-md-mobile text-on-secondary mb-2">
+        Công nghệ tiên tiến. Hiệu suất vượt trội.
+      </h2>
+      <p class="font-body text-body-sm text-on-surface-dark-muted mb-gutter-md">Đồng bộ phần cứng và giám sát thời gian thực.</p>
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrCWl3oLVFbl1QJVHasVemCSmKSExTHqg0371W2LUVvSupNvSwT11VVa9YXCgMvo6DTELDj8lvgzccIe5cB8Xi6W_8w2Sf8sL_69apT8bS7cFOcTUMYbzn3GK1WsMies5Wqp4mT61ob-41Y815kPH40HlIqvmOtZzPg4NN970VnYB8ZTg7lwfdG9ECXzW_ff8Emiw5078oMMUNbloSJqgt1-KiftkwYOcGES7yt_cF4zViZNYuL8sqJntTCK" alt="Công nghệ tấm pin quang điện" class="w-full aspect-[16/9] object-cover rounded-md mb-gutter-md">
+
+      <div class="flex flex-col divide-y divide-outline-dark border-y border-outline-dark">
+        <div class="py-3 flex items-center gap-gutter-md">
+          <span class="material-symbols-outlined text-solar-yellow text-headline-sm" aria-hidden="true">solar_power</span>
+          <span class="font-label text-label-md text-on-secondary">Tấm pin quang điện</span>
+        </div>
+        <div class="py-3 flex items-center gap-gutter-md">
+          <span class="material-symbols-outlined text-energy-blue text-headline-sm" aria-hidden="true">bolt</span>
+          <span class="font-label text-label-md text-on-secondary">Biến tần thông minh</span>
+        </div>
+        <div class="py-3 flex items-center gap-gutter-md">
+          <span class="material-symbols-outlined text-solar-green text-headline-sm" aria-hidden="true">battery_charging_full</span>
+          <span class="font-label text-label-md text-on-secondary">Lưu trữ BESS</span>
+        </div>
+        <div class="py-3 flex items-center gap-gutter-md">
+          <span class="material-symbols-outlined text-on-secondary text-headline-sm" aria-hidden="true">monitoring</span>
+          <span class="font-label text-label-md text-on-secondary">Giám sát thông minh</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 06 — HOW IT WORKS (CARDLESS) -->
+    <section class="bg-surface px-page-margin py-section-sm border-b border-outline-variant">
+      <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-deep-navy mb-2">
+        Từ ý tưởng đến nguồn năng lượng của bạn.
+      </h2>
+      <p class="font-body text-body-sm text-on-surface-variant mb-gutter-md">Quy trình 5 bước rõ ràng, minh bạch.</p>
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrAYXR9RdWdV1A2Tuu-pvBbNGQMeAa7zHWJ8mObysQCLqA3f2ne4VMb0MUhvyFIv3_A8OaywPMI4e5tjTTy82otJuIzvDbO3j54zarg0lhD5JbxrehLQz4AGOCZ9tOIuSaAvbZO2NvMKz9t4ANvyk8wDnQrU-5Fsag95-SwOakcoGG78dV9jJ-eRoTLxDqfZkgXbk1i10mal7ZBj1gsH2QF1xXVO5KhIumTHwBditDKyvEuNaU-Ic9lEx-bgHOn3TQ" alt="Thi công lắp đặt điện mặt trời" class="w-full aspect-[4/3] object-cover rounded-md mb-gutter-md">
+      <div class="flex flex-col divide-y divide-outline-variant border-y border-outline-variant">
+        <div class="py-3 flex items-baseline gap-gutter-md">
+          <span class="font-headline text-title-md text-energy-blue tabular-nums">01</span>
+          <span class="font-title text-title-md text-deep-navy">Tư vấn &amp; khảo sát</span>
+        </div>
+        <div class="py-3 flex items-baseline gap-gutter-md">
+          <span class="font-headline text-title-md text-energy-blue tabular-nums">02</span>
+          <span class="font-title text-title-md text-deep-navy">Thiết kế giải pháp</span>
+        </div>
+        <div class="py-3 flex items-baseline gap-gutter-md">
+          <span class="font-headline text-title-md text-energy-blue tabular-nums">03</span>
+          <span class="font-title text-title-md text-deep-navy">Thi công &amp; lắp đặt</span>
+        </div>
+        <div class="py-3 flex items-baseline gap-gutter-md">
+          <span class="font-headline text-title-md text-energy-blue tabular-nums">04</span>
+          <span class="font-title text-title-md text-deep-navy">Kiểm tra &amp; bàn giao</span>
+        </div>
+        <div class="py-3 flex items-baseline gap-gutter-md">
+          <span class="font-headline text-title-md text-energy-blue tabular-nums">05</span>
+          <span class="font-title text-title-md text-deep-navy">Giám sát &amp; bảo trì</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 07 — FEATURED PROJECTS -->
+    <section id="du-an" class="bg-surface py-section-sm">
+      <div class="px-page-margin mb-gutter-md flex items-end justify-between gap-gutter-sm">
+        <div>
+          <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-deep-navy mb-1">
+            Những công trình tạo nên khác biệt.
+          </h2>
+          <p class="font-body text-body-sm text-on-surface-variant">Vuốt hoặc bấm mũi tên để xem từng dự án.</p>
+        </div>
+        <span id="project-slide-counter" class="shrink-0 font-label text-label-md text-energy-blue tabular-nums">01 / 04</span>
+      </div>
+
+      <div id="project-slider" class="flex overflow-x-auto snap-x snap-mandatory scroll-smooth no-scrollbar">
+        <div class="w-full shrink-0 snap-center px-page-margin">
+          <article class="bg-deep-navy rounded-md overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCf7-fYqDrkWO7Wt-bb3d4mzPtGe2K7a9Nlz4YvdRu-NA3EVPTBlcRb3LJ2xI21Pac_w2dGKGwS2PAzFgyN8A0aUQBqo9qV17Ir383l-iFSsINd9GxPQ1fJNoDM9qwbDgnVjgpuq61uBaAq-Qrb2zAfi91tesMOsO9RRlFWtfwTs0rc8i4ZZrBJFdg8NowzwcauKXxfLsJkMb9VbwXJ9q8Rpj0qoU-SMvqlX4ci3l6nbOSiwtAV5W6_WVFnNXnXKzkoRy6Y" alt="Xí nghiệp may mặc Tân Bình" class="w-full aspect-[4/3] object-cover">
+            <div class="p-gutter-md text-on-secondary">
+              <span class="font-label text-label-sm text-solar-yellow">TP.HCM · 120 kWp</span>
+              <h3 class="font-title text-title-md mt-1">Xí nghiệp May mặc Tân Bình</h3>
+            </div>
+          </article>
+        </div>
+        <div class="w-full shrink-0 snap-center px-page-margin">
+          <article class="bg-deep-navy rounded-md overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCdbZc5mursdYvdIY2ebk6jAAEJjFJq9CBmWTt5V-8WQvKL_-JM0LNophOtBJdJmlemoayCdXrzHjl3EtJVdNW85Ad0umyCG-7Qe8qA4qXk1niDXPjoXukB90p_CD7Dn3EVgwMhK2u8MVDZ1BtoAyyrt0LH-ShxcxZWYU7ugxScbV32wcKUqNj6BHv5nD21lwJwKs1z40y_y330AbboeZIhgIq9JIxLQrTsCO_9qii1zDkFYev6_2BfGlzD" alt="Nhà phố Thủ Đức" class="w-full aspect-[4/3] object-cover">
+            <div class="p-gutter-md text-on-secondary">
+              <span class="font-label text-label-sm text-solar-yellow">Thủ Đức · 8 kWp</span>
+              <h3 class="font-title text-title-md mt-1">Nhà phố Gia đình Thủ Đức</h3>
+            </div>
+          </article>
+        </div>
+        <div class="w-full shrink-0 snap-center px-page-margin">
+          <article class="bg-deep-navy rounded-md overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAY9UMxJz62IZnLhguQLTGQ1gP5h8BuXapyha9kOMkuNUbR0jwzb4xZYcXoArHI2OCtENxodbD3f_3uompUagXj6z61A21foi4rsyziTJocQBR9yB3NRaxYXcI8C-CUv8HbzHxudY2GlMSyUHDfgwT2parbRCZkrqLLqGqNM85hTsHvUPwIIrhvCR6Amo3A302PdWMOW_CZiqO7LY01EL1eD1zVhk0T3tJp5_Xf6aR3QK3CE1u8S1GYO4EKkyeYLzpXsdEz" alt="Văn phòng Đà Nẵng" class="w-full aspect-[4/3] object-cover">
+            <div class="p-gutter-md text-on-secondary">
+              <span class="font-label text-label-sm text-solar-yellow">Đà Nẵng · 35 kWp</span>
+              <h3 class="font-title text-title-md mt-1">Văn phòng Công ty Nội thất</h3>
+            </div>
+          </article>
+        </div>
+        <div class="w-full shrink-0 snap-center px-page-margin">
+          <article class="bg-deep-navy rounded-md overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAVQA5pkzf-8MhagX_rhA9lmwOs0e-3hr4ZIRpLcXP6zpw2NxZVPOLl4otY0Hri7yCWS0H6vIJMiWPhfZfAGMTKXIpy5BJTx970uKbHiL-3vZsf3iTFoAIkSoMwloQu6KOTnxrAMVmn8o4Tro4IqVr23zvKKCr_ViXxj5i6QEU1MM2xeHtX0GTYz88rUgzA1m9gXD4tdpR2bCKpvObwMoK0hAeCom9I8iAmvRlcDpJdI7KdKP2SfHIyD8z96IQ" alt="Xưởng cơ khí Bình Dương" class="w-full aspect-[4/3] object-cover">
+            <div class="p-gutter-md text-on-secondary">
+              <span class="font-label text-label-sm text-solar-yellow">Bình Dương · 85 kWp + Lưu trữ</span>
+              <h3 class="font-title text-title-md mt-1 text-balance">Xưởng Cơ khí Gia công</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="px-page-margin mt-gutter-md flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-2" role="tablist" aria-label="Chọn dự án">
+          <button type="button" data-slide-dot="0" aria-label="Dự án 1" aria-selected="true" class="project-dot h-2 w-6 rounded-full bg-energy-blue transition-all duration-300"></button>
+          <button type="button" data-slide-dot="1" aria-label="Dự án 2" aria-selected="false" class="project-dot h-2 w-2 rounded-full bg-outline-variant transition-all duration-300"></button>
+          <button type="button" data-slide-dot="2" aria-label="Dự án 3" aria-selected="false" class="project-dot h-2 w-2 rounded-full bg-outline-variant transition-all duration-300"></button>
+          <button type="button" data-slide-dot="3" aria-label="Dự án 4" aria-selected="false" class="project-dot h-2 w-2 rounded-full bg-outline-variant transition-all duration-300"></button>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="project-prev" type="button" aria-label="Dự án trước" class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-deep-navy hover:border-energy-blue hover:text-energy-blue transition-colors">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          </button>
+          <button id="project-next" type="button" aria-label="Dự án tiếp theo" class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-deep-navy hover:border-energy-blue hover:text-energy-blue transition-colors">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="px-page-margin mt-gutter-md">
+        <a href="../du-an/DuAnMobile.html" class="inline-flex items-center gap-1 text-energy-blue font-label text-label-md">
+          <span>Xem tất cả dự án</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- SECTION 08 — CALCULATOR PHOTO BANNER -->
+    <section id="uoc-tinh" class="relative px-page-margin py-section-md bg-deep-navy text-on-secondary overflow-hidden">
+      <div class="absolute inset-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCL7jHcZv0xr7C2u5-4iBQszfqwcAB8STeHRd7d1sbbe2jt4hm5WdqriiaGN9WqZag5xOhWPUZn1nyce9HMwMRr51MJGnc946lLIwTyrsr74QF8MxaDzuxOBxZmT_HE_K30unn7I5zTsUAoF1-EKqKn9hpnhkt2WISIjmDB-TDU51EUtP3aq3al5Y0hHBCyp87vMwsktrBKdBspq48r59kg6I4WZfaMs7QLevNM9BXL7_Ea_zQywtAkMFiu0PalecXbHw" alt="Hệ thống điện mặt trời" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-deep-navy/75"></div>
+      </div>
+      <div class="relative z-10 flex flex-col gap-gutter-sm">
+        <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-secondary">
+          Tính toán tiềm năng tiết kiệm năng lượng.
+        </h2>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-dark-muted">
+          Ước tính công suất và chi phí đầu tư phù hợp cho công trình của bạn.
+        </p>
+        <div class="pt-2">
+          <a href="../giai-phap/GiaiPhapMobile.html#cong-cu-uoc-tinh" class="btn-energy inline-flex items-center gap-gutter-sm px-gutter-lg py-3 rounded bg-primary text-on-primary font-label text-label-lg">
+            <span class="relative z-10">Mở công cụ ước tính</span>
+            <span class="relative z-10 material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          <svg class="pointer-events-none absolute inset-0 w-full h-full z-10" viewBox="0 0 200 48" fill="none" preserveAspectRatio="none" aria-hidden="true"><path d="M2 10 L10 2 H188 L198 12" stroke="#E9B84D" stroke-width="1.5" vector-effect="non-scaling-stroke" class="btn-circuit-line"></path><path d="M198 38 L190 46 H12 L2 36" stroke="#2878A5" stroke-width="1.5" vector-effect="non-scaling-stroke" class="btn-circuit-line"></path><circle cx="198" cy="12" r="2.2" fill="#E9B84D" class="btn-circuit-node"></circle><circle cx="2" cy="36" r="2.2" fill="#2878A5" class="btn-circuit-node"></circle></svg>
+        </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 09 & 10 — WHY US & NEWS -->
+    <section id="ve-chung-toi" class="bg-surface px-page-margin py-section-sm flex flex-col gap-gutter-md">
+      <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-deep-navy">
+        Đồng hành cùng bạn trên hành trình năng lượng sạch.
+      </h2>
+      <div class="grid grid-cols-2 gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrD2n92BKLg4k3Q6Zb-PU1g8z2PM91Pkkqqb090qUG7gJEOIVoegvN_SHwiB1djWyQCUqjn7BdNOV9IOKQHV121PLIelCO7tAYweLuROWA0kFLXPP5KBdMjvncsnPK6RQP4_fFQ3wkbWokvCSMMU_1aKgt-HtAWFNxvFEws1f13J7Z6AkWYcaHoNJPsfaio94c8_nGANAxV9oLHk1iMAu9si3FVc_gEvPcFFp9MzI2n2B1ig0wjxNEk" alt="Kỹ sư Nhật Quang" class="w-full aspect-[3/4] object-cover rounded-md">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAi3_u3MwnmOY_DDkqUq4zL99sDnCh2OHhhL4phgZvVIlUQkp6fugeQv5CLbMEbhToJghYJxiaxn_FP7FjkN0-m0JcOBRHO5CjPikXo3iSQ0fsGFiedqJsgRcRkmAreyGFGrPfBeJhggaQRMOwDyCg22_a2Kzt0sBAOoCyLsFZhcHSwNB7-sdr63Da9V95dN2vKD0v-vrYlTw9LqO1uZX6AQyP4nCsJfvXMfjLsUdeuC240zcI5umN5NBYzgeOfzDPASYU" alt="Công trình điện mặt trời" class="w-full aspect-[3/4] object-cover rounded-md">
+      </div>
+      <div class="flex flex-col divide-y divide-outline-variant border-y border-outline-variant">
+        <p class="py-3 font-title text-title-md text-deep-navy">Thiết kế phù hợp từng công trình</p>
+        <p class="py-3 font-title text-title-md text-deep-navy">Thiết bị chính hãng, nguồn gốc rõ ràng</p>
+        <p class="py-3 font-title text-title-md text-deep-navy">Đội ngũ kỹ thuật chuyên môn</p>
+        <p class="py-3 font-title text-title-md text-deep-navy">Hỗ trợ và bảo trì lâu dài</p>
+      </div>
+    </section>
+
+    <section id="tin-tuc" class="bg-surface px-page-margin pb-section-sm flex flex-col gap-gutter-md">
+      <div class="flex items-baseline justify-between gap-2">
+        <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-deep-navy">
+          Góc nhìn về năng lượng tương lai.
+        </h2>
+      </div>
+      <div class="flex flex-col gap-gutter-md">
+        <a href="../tin-tuc/ChiTietBaiVietMobile.html" class="group flex gap-gutter-md items-center">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAqQB_SPB0SrkgQ1Z0aA3yRgtgHC-0mrYXdiwj1O4VxWUUKNgwPkwNkNbx5re0VFruCHPiAnWpXpPdnJ2qfPD_IRbMB03yRClGVhsrrN9rdeEX7uVf0RVDWw6iFXQlgB1B2uhsNaXmnbbTxZAL23PojBEEoevwm-FRdgKlkxZl_PwYg8e68-A_BLAtW6l2k14GK_MCu-19rnMWqH-r_7d-MTe4cB4Bf3AedvjmzUlFZepOb6iwEv624oikZ" alt="Điện mặt trời gia đình" class="w-20 h-20 object-cover rounded shrink-0">
+          <h3 class="font-title text-body-md font-semibold text-deep-navy group-hover:text-energy-blue transition-colors text-balance">Những điều cần biết trước khi lắp điện mặt trời cho gia đình.</h3>
+        </a>
+        <a href="../tin-tuc/ChiTietBaiVietMobile.html" class="group flex gap-gutter-md items-center">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAw87cOMxncesFiuT7NlwLn0zzVbI8h_-ke8jB9CHdYzf2YnsHjQYIRAaxnGBF1jsWB4Yk5zPCA8RGjB5PlapO6uZ-2eOCBcwem8PbQ0mHhVO3bBUjG1KUjFOt_lao6okcqKyhYvM0aGkjMXhtuOjqdVRHr-CKFiEZ30xKayhSQElIeXAbQ_WTv7utDgC9i7Drq-exjOQVTtiKk6mMuHhXCu8T2iN-LSN2C1oB9n4hpE8yvflMDQQ" alt="Điện mặt trời nhà xưởng" class="w-20 h-20 object-cover rounded shrink-0">
+          <h3 class="font-title text-body-md font-semibold text-deep-navy group-hover:text-energy-blue transition-colors">Điện mặt trời áp mái cho nhà xưởng: Cơ hội tối ưu chi phí.</h3>
+        </a>
+        <a href="../tin-tuc/ChiTietBaiVietMobile.html" class="group flex gap-gutter-md items-center">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAn-_TidJjWjse6KmcDqpIMDu9AhPEwiSR2iv8t_24CEF6ylt081vJ96BeWs0e_xFjh7wM1c10ye5nMYfqGfWLUhgr4OFGzY6XXOMw_JtTZ8T38zZPqol4tTErNNdoasIGGHWfbPP5ktnBCSpOM7M7EWt2To-hJpgSY-M0whgZOSTd7MFhxMPvl16lXXZpVKoyDwoNJlagiA9YxCIg1tYkR6ts3EO4F6dNiCmD2Gu7HZDkR9NjNYA" alt="Pin lưu trữ" class="w-20 h-20 object-cover rounded shrink-0">
+          <h3 class="font-title text-body-md font-semibold text-deep-navy group-hover:text-energy-blue transition-colors text-balance">Hệ thống pin lưu trữ năng lượng hoạt động như thế nào?</h3>
+        </a>
+      </div>
+      <a href="../tin-tuc/TinTucMobile.html" class="inline-flex items-center gap-1 text-energy-blue font-label text-label-md pt-1">
+        <span>Xem tất cả tin tức</span>
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+      </a>
+    </section>
+
+    <!-- SECTION 11 — FINAL CTA -->
+    <section id="tu-van" class="relative px-page-margin py-section-sm bg-deep-navy text-on-secondary text-center overflow-hidden">
+      <div class="absolute inset-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAU_jTWg7DAm8z8K3FWwdI6a9mopxIXzf0TJJ6UXg780UDyOIK_4va7xzjyJd9pxFptoZ5JDjhQOuSNfdD0D56x7VRBBP9Ng5mqpaSkmxRxCFXmkiyAwlegAo-6gYRDa2HnbRxb9Yny301FSPhgoQ7qbwA-6CkAl4-zdPE6KHMRvUASdmVT6HH8TTTEPh3S94xyYukTDgpeKAjuuGbBXpP0YcsSjiYZZd6VZaAGGFPqbmeIX017DaYRZDo" alt="Điện mặt trời giờ vàng" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-deep-navy/75"></div>
+      </div>
+      <div class="relative z-10">
+        <h2 data-design-text-token="display-md-mobile" class="font-display text-display-md-mobile text-on-secondary mb-2">
+          Cùng kiến tạo tương lai năng lượng bền vững.
+        </h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-dark-muted mb-gutter-md">
+          Chia sẻ nhu cầu của bạn. Chúng tôi sẽ giúp bạn tìm ra giải pháp năng lượng phù hợp.
+        </p>
+        <div class="flex flex-col gap-gutter-sm">
+          <a href="../lien-he/LienHeMobile.html" class="w-full py-3.5 rounded bg-primary text-on-primary font-label text-label-lg">Đăng ký tư vấn</a>
+          <a href="../giai-phap/GiaiPhapMobile.html#cong-cu-uoc-tinh" class="w-full py-3.5 rounded border border-on-secondary/40 text-on-secondary font-label text-label-lg">Ước tính công suất</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SECTION 12 — FOOTER -->
+  <footer id="lien-he" class="bg-deep-navy text-on-secondary px-page-margin py-section-sm border-t border-outline-dark">
+    <div class="flex items-center gap-gutter-sm mb-3">
+      <svg width="24" height="24" viewBox="0 0 28 28" fill="none" aria-hidden="true" class="shrink-0">
+        <rect x="2" y="2" width="11" height="11" rx="1.5" fill="#E9B84D"></rect>
+        <rect x="15" y="2" width="11" height="11" rx="1.5" fill="#2878A5"></rect>
+        <rect x="2" y="15" width="11" height="11" rx="1.5" fill="#2878A5"></rect>
+        <rect x="15" y="15" width="11" height="11" rx="1.5" fill="#F6F7F3"></rect>
+      </svg>
+      <p class="font-headline text-title-md">NHẬT QUANG</p>
+    </div>
+    <p class="font-body text-body-sm text-on-surface-dark-muted mb-4">
+      Tòa nhà Nhật Quang, TP. Thủ Đức, TP. Hồ Chí Minh · Hotline: 1900 0000 (Mẫu) · lienhe@nhatquang.vn
+    </p>
+    <div class="flex flex-wrap gap-x-4 gap-y-2 pb-4 mb-4 border-b border-outline-dark font-label text-label-md text-on-surface-dark-muted">
+      <a href="../ve-chung-toi/VeChungToiMobile.html" class="hover:text-on-secondary">Về chúng tôi</a>
+      <a href="../giai-phap/GiaiPhapMobile.html" class="hover:text-on-secondary">Giải pháp</a>
+      <a href="../du-an/DuAnMobile.html" class="hover:text-on-secondary">Dự án</a>
+      <a href="../tin-tuc/TinTucMobile.html" class="hover:text-on-secondary">Tin tức</a>
+      <a href="../lien-he/LienHeMobile.html" class="hover:text-on-secondary">Liên hệ</a>
+    </div>
+    <p class="font-body text-body-sm text-on-surface-dark-muted">
+      © 2026 CÔNG TY ĐIỆN MẶT TRỜI NHẬT QUANG. GPKD: 03XXXXXXXX (Mẫu).
+    </p>
+  </footer>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('mobile-menu-toggle');
+      const icon = document.getElementById('mobile-menu-icon');
+      const drawer = document.getElementById('mobile-drawer');
+
+      function setDrawer(open) {
+        if (!btn || !drawer) return;
+        drawer.classList.toggle('is-open', open);
+        drawer.setAttribute('aria-hidden', open ? 'false' : 'true');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        btn.setAttribute('aria-label', open ? 'Đóng menu điều hướng' : 'Mở menu điều hướng');
+        if (icon) {
+          icon.textContent = open ? 'close' : 'menu';
+          icon.style.transform = open ? 'rotate(90deg)' : 'rotate(0deg)';
+        }
+      }
+
+      if (btn && drawer) {
+        btn.addEventListener('click', () => {
+          const isOpen = drawer.classList.contains('is-open');
+          setDrawer(!isOpen);
+        });
+
+        drawer.querySelectorAll('a').forEach((link) => {
+          link.addEventListener('click', () => setDrawer(false));
+        });
+      }
+
+      const slider = document.getElementById('project-slider');
+      const prevBtn = document.getElementById('project-prev');
+      const nextBtn = document.getElementById('project-next');
+      const counter = document.getElementById('project-slide-counter');
+      const dots = Array.from(document.querySelectorAll('.project-dot'));
+      const totalSlides = dots.length;
+      let currentSlide = 0;
+
+      function updateSlideUI(index) {
+        currentSlide = Math.max(0, Math.min(index, totalSlides - 1));
+        if (counter) {
+          counter.textContent = '0' + (currentSlide + 1) + ' / 0' + totalSlides;
+        }
+        dots.forEach((dot, i) => {
+          const active = i === currentSlide;
+          dot.setAttribute('aria-selected', active ? 'true' : 'false');
+          dot.classList.toggle('w-6', active);
+          dot.classList.toggle('bg-energy-blue', active);
+          dot.classList.toggle('w-2', !active);
+          dot.classList.toggle('bg-outline-variant', !active);
+        });
+      }
+
+      function goToSlide(index) {
+        if (!slider) return;
+        const target = (index + totalSlides) % totalSlides;
+        slider.scrollTo({ left: target * slider.clientWidth, behavior: 'smooth' });
+        updateSlideUI(target);
+      }
+
+      if (slider && totalSlides > 0) {
+        if (prevBtn) prevBtn.addEventListener('click', () => goToSlide(currentSlide - 1));
+        if (nextBtn) nextBtn.addEventListener('click', () => goToSlide(currentSlide + 1));
+        dots.forEach((dot, i) => dot.addEventListener('click', () => goToSlide(i)));
+
+        let scrollTimer;
+        slider.addEventListener('scroll', () => {
+          clearTimeout(scrollTimer);
+          scrollTimer = setTimeout(() => {
+            if (slider.clientWidth > 0) {
+              const index = Math.round(slider.scrollLeft / slider.clientWidth);
+              updateSlideUI(index);
+            }
+          }, 60);
+        }, { passive: true });
+      }
+    })();
+  </script>
+
+  <!-- PAGE TOP BUTTON -->
+  <a href="#top" onclick="window.scrollTo({ top: 0, behavior: &#39;smooth&#39; }); return false;" aria-label="Lên đầu trang" class="fixed bottom-5 right-5 z-40 w-11 h-11 rounded-full bg-primary text-on-primary border border-on-primary/20 shadow-lg flex items-center justify-center hover:bg-deep-navy transition-colors duration-state-change">
+    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_upward</span>
+  </a>
+
+
+</body></html>

@@ -1,0 +1,838 @@
+<!DOCTYPE html><html lang="vi" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NHẬT QUANG — Dự án Tiêu biểu</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#102A35',
+        'energy-blue': '#2878A5',
+        'solar-green': '#8BAF69',
+        'warm-white': '#F6F7F3',
+        'graphite': '#303A3E',
+        'solar-yellow': '#E9B84D',
+        'primary': '#2878A5',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E0F4FF',
+        'on-primary-container': '#001E2F',
+        'secondary': '#102A35',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#1A333F',
+        'on-secondary-container': '#CCE6F5',
+        'tertiary': '#8BAF69',
+        'on-tertiary': '#0D2000',
+        'surface': '#F6F7F3',
+        'on-surface': '#102A35',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFF1EC',
+        'surface-container': '#E6E9E2',
+        'surface-container-high': '#DCE0D8',
+        'on-surface-variant': '#303A3E',
+        'surface-dark': '#102A35',
+        'on-surface-dark': '#F6F7F3',
+        'surface-dark-elevated': '#1A333F',
+        'on-surface-dark-muted': '#B0CAD9',
+        'outline': '#697377',
+        'outline-variant': '#C2C7CB',
+        'outline-dark': '#324A56',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '72px',
+        'section-lg': '96px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Be Vietnam Pro"', 'sans-serif'],
+        'body': ['"Be Vietnam Pro"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '300ms',
+        'section-reveal': '500ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'section-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'section-reveal': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    @keyframes energyFlow {
+      to { stroke-dashoffset: -36; }
+    }
+    .energy-line {
+      stroke-dasharray: 8 10;
+      animation: energyFlow 2s linear infinite;
+    }
+
+    @keyframes pulseNode {
+      0%, 100% { transform: scale(1); opacity: 0.95; }
+      50% { transform: scale(1.35); opacity: 0.4; }
+    }
+    .pulse-node {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseNode 2.4s ease-in-out infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .energy-line, .pulse-node { animation: none !important; }
+    }
+  
+    .nav-circuit-link .nav-trace-top,
+    .nav-circuit-link .nav-trace-bottom {
+      stroke-dasharray: 140;
+      stroke-dashoffset: 140;
+      transition: stroke-dashoffset 0.35s cubic-bezier(0.2, 0, 0, 1), opacity 0.25s ease;
+      opacity: 0;
+    }
+    .nav-circuit-link .nav-trace-node {
+      opacity: 0;
+      transition: opacity 0.25s ease 0.15s;
+    }
+    .nav-circuit-link:hover .nav-trace-top,
+    .nav-circuit-link:hover .nav-trace-bottom,
+    .nav-circuit-link.is-active .nav-trace-top,
+    .nav-circuit-link.is-active .nav-trace-bottom {
+      stroke-dashoffset: 0;
+      opacity: 1;
+    }
+    .nav-circuit-link:hover .nav-trace-node,
+    .nav-circuit-link.is-active .nav-trace-node {
+      opacity: 1;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .nav-circuit-link .nav-trace-top,
+      .nav-circuit-link .nav-trace-bottom,
+      .nav-circuit-link .nav-trace-node { transition: none !important; }
+    }
+  
+    .btn-energy {
+      position: relative;
+      overflow: hidden;
+      isolation: isolate;
+    }
+    .btn-energy::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(110deg, transparent 20%, rgba(233, 184, 77, 0.22) 50%, transparent 80%);
+      transform: translateX(-120%);
+      transition: transform 0.55s cubic-bezier(0.2, 0, 0, 1);
+      z-index: 0;
+      pointer-events: none;
+    }
+    .btn-energy:hover::before {
+      transform: translateX(120%);
+    }
+    .btn-energy .btn-circuit-line {
+      stroke-dasharray: 180;
+      stroke-dashoffset: 180;
+      transition: stroke-dashoffset 0.45s cubic-bezier(0.2, 0, 0, 1), opacity 0.25s ease;
+      opacity: 0;
+    }
+    .btn-energy .btn-circuit-node {
+      opacity: 0;
+      transition: opacity 0.25s ease 0.18s;
+    }
+    .btn-energy:hover .btn-circuit-line {
+      stroke-dashoffset: 0;
+      opacity: 1;
+    }
+    .btn-energy:hover .btn-circuit-node {
+      opacity: 1;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .btn-energy::before,
+      .btn-energy .btn-circuit-line,
+      .btn-energy .btn-circuit-node {
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-energy-blue selection:text-on-primary">
+
+  <!-- SHARED HEADER -->
+  <header id="site-header" class="sticky top-0 left-0 right-0 z-50 border-b border-on-secondary/15 bg-deep-navy text-on-secondary">
+    <div class="max-w-7xl mx-auto px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
+      <a href="../homepage-desktop/NovaSolarHomepage.html" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-energy-blue rounded-sm">
+        <svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true" class="shrink-0">
+          <rect x="2" y="2" width="11" height="11" rx="1.5" fill="#E9B84D"></rect>
+          <rect x="15" y="2" width="11" height="11" rx="1.5" fill="#2878A5"></rect>
+          <rect x="2" y="15" width="11" height="11" rx="1.5" fill="#2878A5"></rect>
+          <rect x="15" y="15" width="11" height="11" rx="1.5" fill="#F6F7F3"></rect>
+        </svg>
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg tracking-tight">NHẬT QUANG</span>
+      </a>
+
+      <nav aria-label="Điều hướng chính" class="hidden lg:flex items-center gap-gutter-xl">
+        <a href="../homepage-desktop/NovaSolarHomepage.html" data-design-text-token="label-lg" class="nav-circuit-link relative px-3 py-2 font-label text-label-lg text-on-secondary hover:text-solar-yellow transition-colors duration-state-change">
+          <span>Trang chủ</span>
+          <svg class="pointer-events-none absolute inset-0 w-full h-full overflow-visible" viewBox="0 0 100 34" fill="none" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 0 L8 4 H92 L100 17" stroke="#2878A5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" class="nav-trace-top"></path>
+            <path d="M100 34 L92 30 H8 L0 17" stroke="#2878A5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" class="nav-trace-bottom"></path>
+            <circle cx="100" cy="17" r="1.5" fill="#2878A5" class="nav-trace-node"></circle>
+            <circle cx="0" cy="17" r="1.5" fill="#2878A5" class="nav-trace-node"></circle>
+          </svg>
+        </a>
+        <a href="../ve-chung-toi/VeChungToi.html" data-design-text-token="label-lg" class="nav-circuit-link relative px-3 py-2 font-label text-label-lg text-on-secondary hover:text-solar-yellow transition-colors duration-state-change">
+          <span>Về chúng tôi</span>
+          <svg class="pointer-events-none absolute inset-0 w-full h-full overflow-visible" viewBox="0 0 100 34" fill="none" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 0 L8 4 H92 L100 17" stroke="#2878A5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" class="nav-trace-top"></path>
+            <path d="M100 34 L92 30 H8 L0 17" stroke="#2878A5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" class="nav-trace-bottom"></path>
+            <circle cx="100" cy="17" r="1.5" fill="#2878A5" class="nav-trace-node"></circle>
+            <circle cx="0" cy="17" r="1.5" fill="#2878A5" class="nav-trace-node"></circle>
+          </svg>
+        </a>
+        <a href="../giai-phap/GiaiPhap.html" data-design-text-token="label-lg" class="nav-circuit-link relative px-3 py-2 font-label text-label-lg text-on-secondary hover:text-solar-yellow transition-colors duration-state-change">
+          <span>Giải pháp</span>
+          <svg class="pointer-events-none absolute inset-0 w-full h-full overflow-visible" viewBox="0 0 100 34" fill="none" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 0 L8 4 H92 L100 17" stroke="#2878A5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" class="nav-trace-top"></path>
+            <path d="M100 34 L92 30 H8 L0 17" stroke="#2878A5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" class="nav-trace-bottom"></path>
+            <circle cx="100" cy="17" r="1.5" fill="#2878A5" class="nav-trace-node"></circle>
+            <circle cx="0" cy="17" r="1.5" fill="#2878A5" class="nav-trace-node"></circle>
+          </svg>
+        </a>
+        <a href="#" data-design-text-token="label-lg" class="nav-circuit-link is-active relative px-3 py-2 font-label text-label-lg text-solar-yellow transition-colors duration-state-change">
+          <span>Dự án</span>
+          <svg class="pointer-events-none absolute inset-0 w-full h-full overflow-visible" viewBox="0 0 100 34" fill="none" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 0 L8 4 H92 L100 17" stroke="#2878A5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" class="nav-trace-top"></path>
+            <path d="M100 34 L92 30 H8 L0 17" stroke="#2878A5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" class="nav-trace-bottom"></path>
+            <circle cx="100" cy="17" r="1.5" fill="#2878A5" class="nav-trace-node"></circle>
+            <circle cx="0" cy="17" r="1.5" fill="#2878A5" class="nav-trace-node"></circle>
+          </svg>
+        </a>
+        <a href="../tin-tuc/TinTuc.html" data-design-text-token="label-lg" class="nav-circuit-link relative px-3 py-2 font-label text-label-lg text-on-secondary hover:text-solar-yellow transition-colors duration-state-change">
+          <span>Tin tức</span>
+          <svg class="pointer-events-none absolute inset-0 w-full h-full overflow-visible" viewBox="0 0 100 34" fill="none" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 0 L8 4 H92 L100 17" stroke="#2878A5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" class="nav-trace-top"></path>
+            <path d="M100 34 L92 30 H8 L0 17" stroke="#2878A5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" class="nav-trace-bottom"></path>
+            <circle cx="100" cy="17" r="1.5" fill="#2878A5" class="nav-trace-node"></circle>
+            <circle cx="0" cy="17" r="1.5" fill="#2878A5" class="nav-trace-node"></circle>
+          </svg>
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-md">
+        <a href="../lien-he/LienHe.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="btn-energy inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-deep-navy hover:text-solar-yellow transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" class="relative z-10 font-label text-label-lg">Liên hệ</span>
+          <svg class="pointer-events-none absolute inset-0 w-full h-full z-10" viewBox="0 0 200 48" fill="none" preserveAspectRatio="none" aria-hidden="true"><path d="M2 10 L10 2 H188 L198 12" stroke="#E9B84D" stroke-width="1.5" vector-effect="non-scaling-stroke" class="btn-circuit-line"></path><path d="M198 38 L190 46 H12 L2 36" stroke="#2878A5" stroke-width="1.5" vector-effect="non-scaling-stroke" class="btn-circuit-line"></path><circle cx="198" cy="12" r="2.2" fill="#E9B84D" class="btn-circuit-node"></circle><circle cx="2" cy="36" r="2.2" fill="#2878A5" class="btn-circuit-node"></circle></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- SECTION 01 — PROJECTS HERO -->
+    <section class="relative bg-deep-navy text-on-secondary py-section-lg overflow-hidden">
+      <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 1440 620" fill="none" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 140 H380 L460 220 H1020 L1100 140 H1440" stroke="#2878A5" stroke-opacity="0.45" stroke-width="1.4" class="energy-line"></path>
+        <path d="M160 620 V500 L240 420 H860 L940 500 H1440" stroke="#E9B84D" stroke-opacity="0.35" stroke-width="1.2" class="energy-line"></path>
+        <circle cx="460" cy="220" r="4" fill="#E9B84D" class="pulse-node"></circle>
+        <circle cx="940" cy="500" r="4" fill="#2878A5" class="pulse-node"></circle>
+      </svg>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-gutter-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <h1 data-design-text-token="display-lg" class="font-display text-display-lg text-on-secondary text-balance">
+              Công trình thực tế đã bàn giao.
+            </h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-dark-muted max-w-2xl text-pretty">
+              Tổng hợp các dự án điện mặt trời hộ gia đình, văn phòng và nhà xưởng SME do đội ngũ kỹ sư Nhật Quang trực tiếp khảo sát, thiết kế và thi công trọn gói.
+            </p>
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <a href="#danh-sach-du-an" class="btn-energy inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-deep-navy hover:text-solar-yellow transition-colors duration-state-change group">
+                <span data-design-text-token="label-lg" class="relative z-10 font-label text-label-lg">Xem danh sách dự án</span>
+                <span class="relative z-10 material-symbols-outlined text-title-md transition-transform duration-state-change group-hover:translate-y-0.5" aria-hidden="true">arrow_downward</span>
+          <svg class="pointer-events-none absolute inset-0 w-full h-full z-10" viewBox="0 0 200 48" fill="none" preserveAspectRatio="none" aria-hidden="true"><path d="M2 10 L10 2 H188 L198 12" stroke="#E9B84D" stroke-width="1.5" vector-effect="non-scaling-stroke" class="btn-circuit-line"></path><path d="M198 38 L190 46 H12 L2 36" stroke="#2878A5" stroke-width="1.5" vector-effect="non-scaling-stroke" class="btn-circuit-line"></path><circle cx="198" cy="12" r="2.2" fill="#E9B84D" class="btn-circuit-node"></circle><circle cx="2" cy="36" r="2.2" fill="#2878A5" class="btn-circuit-node"></circle></svg>
+        </a>
+              <a href="../giai-phap/GiaiPhap.html#cong-cu-uoc-tinh" class="btn-energy inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded border border-on-secondary/40 bg-deep-navy/60 text-on-secondary font-label text-label-lg hover:bg-deep-navy hover:text-solar-yellow hover:border-energy-blue transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="relative z-10 font-label text-label-lg">Ước tính công trình tương tự</span>
+          <svg class="pointer-events-none absolute inset-0 w-full h-full z-10" viewBox="0 0 200 48" fill="none" preserveAspectRatio="none" aria-hidden="true"><path d="M2 10 L10 2 H188 L198 12" stroke="#E9B84D" stroke-width="1.5" vector-effect="non-scaling-stroke" class="btn-circuit-line"></path><path d="M198 38 L190 46 H12 L2 36" stroke="#2878A5" stroke-width="1.5" vector-effect="non-scaling-stroke" class="btn-circuit-line"></path><circle cx="198" cy="12" r="2.2" fill="#E9B84D" class="btn-circuit-node"></circle><circle cx="2" cy="36" r="2.2" fill="#2878A5" class="btn-circuit-node"></circle></svg>
+        </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 grid grid-cols-3 gap-gutter-md pt-gutter-lg lg:pt-0 border-t lg:border-t-0 lg:border-l border-outline-dark lg:pl-gutter-xl">
+            <div class="flex flex-col gap-gutter-xs">
+              <p class="font-display text-headline-lg text-solar-yellow tabular-nums">85+</p>
+              <p class="font-body text-body-sm text-on-surface-dark-muted">Công trình bàn giao</p>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <p class="font-display text-headline-lg text-on-secondary tabular-nums whitespace-nowrap">4,2 MWp</p>
+              <p class="font-body text-body-sm text-on-surface-dark-muted">Tổng công suất</p>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <p class="font-display text-headline-lg text-solar-green tabular-nums">99,4%</p>
+              <p class="font-body text-body-sm text-on-surface-dark-muted">Thời gian ổn định</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 02 — INTERACTIVE PROJECT DIRECTORY -->
+    <section id="danh-sach-du-an" class="relative bg-surface py-section-lg border-b border-outline-variant overflow-hidden">
+      <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 1440 900" fill="none" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 110 H420 L500 190 H1080 L1160 110 H1440" stroke="#94A3B8" stroke-opacity="0.2" stroke-width="1.2"></path>
+        <path d="M180 900 V720 L260 640 H940 L1020 720 H1440" stroke="#94A3B8" stroke-opacity="0.16" stroke-width="1"></path>
+        <circle cx="500" cy="190" r="3" fill="#94A3B8" fill-opacity="0.28"></circle>
+        <circle cx="1020" cy="720" r="3" fill="#94A3B8" fill-opacity="0.25"></circle>
+      </svg>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-gutter-xl">
+        <div class="w-full flex flex-col gap-gutter-lg mb-gutter-xl">
+          <div class="w-full flex flex-col gap-gutter-sm">
+            <h2 data-design-text-token="display-md" class="font-display text-display-md text-deep-navy">
+              Danh mục công trình tiêu biểu.
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              Lọc theo nhóm công trình để xem thông số công suất, cấu hình thiết bị và hiệu quả thực tế.
+            </p>
+          </div>
+
+          <!-- Interactive Filter Tabs (100% width) -->
+          <div class="w-full grid grid-cols-2 sm:grid-cols-4 gap-gutter-sm" role="group" aria-label="Lọc dự án theo loại công trình">
+            <button type="button" data-filter="all" class="proj-filter-btn w-full px-4 py-2.5 rounded border border-energy-blue bg-primary text-on-primary font-label text-label-md text-center transition-colors duration-state-change">
+              Tất cả (11)
+            </button>
+            <button type="button" data-filter="residential" class="proj-filter-btn w-full px-4 py-2.5 rounded border border-outline-variant bg-surface-container-lowest text-deep-navy font-label text-label-md text-center hover:border-energy-blue transition-colors duration-state-change">
+              Hộ gia đình
+            </button>
+            <button type="button" data-filter="commercial" class="proj-filter-btn w-full px-4 py-2.5 rounded border border-outline-variant bg-surface-container-lowest text-deep-navy font-label text-label-md text-center hover:border-energy-blue transition-colors duration-state-change">
+              Thương mại &amp; Văn phòng
+            </button>
+            <button type="button" data-filter="factory" class="proj-filter-btn w-full px-4 py-2.5 rounded border border-outline-variant bg-surface-container-lowest text-deep-navy font-label text-label-md text-center hover:border-energy-blue transition-colors duration-state-change">
+              Nhà xưởng &amp; BESS
+            </button>
+          </div>
+        </div>
+
+        <!-- 6 Project Cards Grid -->
+        <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-xl items-stretch">
+          <!-- Project 1 -->
+          <article data-category="residential" class="project-card rounded-md border border-outline-variant bg-surface-container-lowest overflow-hidden flex flex-col">
+            <div class="aspect-[16/10] overflow-hidden bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBseHC8yAiVNjXjw-EHkK11-u5v8092TzuuYCtMlKJTfx3R28zgqmJzjQsGpnPKlT4Jd-sutwjRFCfQZR826YGFr2QMyvb63FvGs-PXFhle1v4LJjqRx8DxRYXVtPz1vgDHEW-AhlwAuvtU7YHzBYyPNGkesm2rZFy-BbvlezX_Ka01WvjNw_rksV4w_SAAQSfbqQkXAfkoiP3UsavranFZvN0JTg1PCUamwNraIYkUGTHQE5v70S3WlcUE" alt="Hệ thống điện mặt trời biệt thự Thảo Điền TP.HCM" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-energy-blue uppercase">Hộ gia đình · TP.HCM</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-outline tabular-nums">08/2026</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-deep-navy">Biệt thự Thảo Điền, TP. Thủ Đức</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant flex-1">
+                Hệ thống áp mái ngói kết hợp pin lưu trữ 10 kWh giúp gia đình chủ động điện sinh hoạt cả ngày lẫn đêm.
+              </p>
+              <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+                <div>
+                  <span class="font-label text-label-sm text-outline block">Công suất</span>
+                  <span class="font-headline text-title-md text-deep-navy tabular-nums">12 kWp</span>
+                </div>
+                <div>
+                  <span class="font-label text-label-sm text-outline block">Tiết kiệm</span>
+                  <span class="font-headline text-title-md text-energy-blue tabular-nums">~4,6 triệu/tháng</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article data-category="factory" class="project-card rounded-md border border-outline-variant bg-surface-container-lowest overflow-hidden flex flex-col">
+            <div class="aspect-[16/10] overflow-hidden bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCf7-fYqDrkWO7Wt-bb3d4mzPtGe2K7a9Nlz4YvdRu-NA3EVPTBlcRb3LJ2xI21Pac_w2dGKGwS2PAzFgyN8A0aUQBqo9qV17Ir383l-iFSsINd9GxPQ1fJNoDM9qwbDgnVjgpuq61uBaAq-Qrb2zAfi91tesMOsO9RRlFWtfwTs0rc8i4ZZrBJFdg8NowzwcauKXxfLsJkMb9VbwXJ9q8Rpj0qoU-SMvqlX4ci3l6nbOSiwtAV5W6_WVFnNXnXKzkoRy6Y" alt="Hệ thống điện mặt trời xưởng cơ khí Tân Uyên Bình Dương" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-energy-blue uppercase">Nhà xưởng · Bình Dương</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-outline tabular-nums">06/2026</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-deep-navy">Xưởng cơ khí Tân Uyên</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant flex-1">
+                Cấu hình hòa lưới bám tải 3 pha cung cấp trực tiếp cho dây chuyền CNC và giảm nhiệt mái tôn xưởng sản xuất.
+              </p>
+              <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+                <div>
+                  <span class="font-label text-label-sm text-outline block">Công suất</span>
+                  <span class="font-headline text-title-md text-deep-navy tabular-nums">120 kWp</span>
+                </div>
+                <div>
+                  <span class="font-label text-label-sm text-outline block">Hiệu quả</span>
+                  <span class="font-headline text-title-md text-energy-blue tabular-nums">Giảm 42% hóa đơn</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article data-category="commercial" class="project-card rounded-md border border-outline-variant bg-surface-container-lowest overflow-hidden flex flex-col">
+            <div class="aspect-[16/10] overflow-hidden bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAY9UMxJz62IZnLhguQLTGQ1gP5h8BuXapyha9kOMkuNUbR0jwzb4xZYcXoArHI2OCtENxodbD3f_3uompUagXj6z61A21foi4rsyziTJocQBR9yB3NRaxYXcI8C-CUv8HbzHxudY2GlMSyUHDfgwT2parbRCZkrqLLqGqNM85hTsHvUPwIIrhvCR6Amo3A302PdWMOW_CZiqO7LY01EL1eD1zVhk0T3tJp5_Xf6aR3QK3CE1u8S1GYO4EKkyeYLzpXsdEz" alt="Hệ thống điện mặt trời tòa nhà văn phòng Hải Châu Đà Nẵng" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-energy-blue uppercase">Văn phòng · Đà Nẵng</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-outline tabular-nums">05/2026</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-deep-navy">Tòa nhà Văn phòng Hải Châu</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant flex-1">
+                Lắp đặt hệ khung nhôm nâng góc trên sân thượng bê tông, cắt giảm tải điều hòa trung tâm giờ cao điểm.
+              </p>
+              <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+                <div>
+                  <span class="font-label text-label-sm text-outline block">Công suất</span>
+                  <span class="font-headline text-title-md text-deep-navy tabular-nums">45 kWp</span>
+                </div>
+                <div>
+                  <span class="font-label text-label-sm text-outline block">Sản lượng</span>
+                  <span class="font-headline text-title-md text-energy-blue tabular-nums">~5.800 kWh/tháng</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article data-category="factory" class="project-card rounded-md border border-outline-variant bg-surface-container-lowest overflow-hidden flex flex-col">
+            <div class="aspect-[16/10] overflow-hidden bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAVQA5pkzf-8MhagX_rhA9lmwOs0e-3hr4ZIRpLcXP6zpw2NxZVPOLl4otY0Hri7yCWS0H6vIJMiWPhfZfAGMTKXIpy5BJTx970uKbHiL-3vZsf3iTFoAIkSoMwloQu6KOTnxrAMVmn8o4Tro4IqVr23zvKKCr_ViXxj5i6QEU1MM2xeHtX0GTYz88rUgzA1m9gXD4tdpR2bCKpvObwMoK0hAeCom9I8iAmvRlcDpJdI7KdKP2SfHIyD8z96IQ" alt="Hệ thống lưu trữ BESS kho lạnh Bến Lức Long An" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-energy-blue uppercase">BESS · Long An</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-outline tabular-nums">03/2026</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-deep-navy">Kho lạnh Bến Lức &amp; BESS 100 kWh</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant flex-1">
+                Tích hợp tủ lưu trữ công nghiệp để giữ nguồn điện liên tục cho hệ thống làm lạnh và tối ưu giá điện giờ cao điểm.
+              </p>
+              <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+                <div>
+                  <span class="font-label text-label-sm text-outline block">Công suất</span>
+                  <span class="font-headline text-title-md text-deep-navy tabular-nums">150 kWp + BESS</span>
+                </div>
+                <div>
+                  <span class="font-label text-label-sm text-outline block">Chuyển mạch</span>
+                  <span class="font-headline text-title-md text-energy-blue tabular-nums">&lt; 10ms liên tục</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article data-category="residential" class="project-card rounded-md border border-outline-variant bg-surface-container-lowest overflow-hidden flex flex-col">
+            <div class="aspect-[16/10] overflow-hidden bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAi3_u3MwnmOY_DDkqUq4zL99sDnCh2OHhhL4phgZvVIlUQkp6fugeQv5CLbMEbhToJghYJxiaxn_FP7FjkN0-m0JcOBRHO5CjPikXo3iSQ0fsGFiedqJsgRcRkmAreyGFGrPfBeJhggaQRMOwDyCg22_a2Kzt0sBAOoCyLsFZhcHSwNB7-sdr63Da9V95dN2vKD0v-vrYlTw9LqO1uZX6AQyP4nCsJfvXMfjLsUdeuC240zcI5umN5NBYzgeOfzDPASYU" alt="Hệ thống điện mặt trời nhà phố Quận 7 TP.HCM" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-energy-blue uppercase">Hộ gia đình · TP.HCM</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-outline tabular-nums">02/2026</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-deep-navy">Nhà phố mái ngói Quận 7</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant flex-1">
+                Thi công áp sát mái ngói không khoan cắt thấm dột, đáp ứng nhu cầu điều hòa và sạc xe điện tại nhà ban ngày.
+              </p>
+              <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+                <div>
+                  <span class="font-label text-label-sm text-outline block">Công suất</span>
+                  <span class="font-headline text-title-md text-deep-navy tabular-nums">8 kWp</span>
+                </div>
+                <div>
+                  <span class="font-label text-label-sm text-outline block">Tiết kiệm</span>
+                  <span class="font-headline text-title-md text-energy-blue tabular-nums">~3,1 triệu/tháng</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+          <article data-category="factory" class="project-card rounded-md border border-outline-variant bg-surface-container-lowest overflow-hidden flex flex-col">
+            <div class="aspect-[16/10] overflow-hidden bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA0g0H9w3cr34ML05cSvxafjShRlOXsLbc3j7yoN38RUWf27pPyWOsAPzx2RSq3wHdl1C8HKrY2yi1HfeIPCC4tznSZEA7-L0Snq2AvBdZb55OG_kyQa4OL_Ayudle6xMlQ7c2mJdeCpE-gx8Gmd-3iSMGD0OsMqOCiI7Dc-i-sXKzscT9CawZzTBdbb0BwhPDZWiTteUEqxzVnUW5ekEE4cNk8qfsVaf-VT8dldbCYwdM3dfq7Zk3YfYBwQPZE" alt="Hệ thống điện mặt trời xí nghiệp bao bì Nhơn Trạch Đồng Nai" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-energy-blue uppercase">Nhà xưởng · Đồng Nai</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-outline tabular-nums">01/2026</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-deep-navy">Xí nghiệp bao bì Nhơn Trạch</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant flex-1">
+                Phủ 620 m² mái tôn seamlock bằng kẹp chuyên dụng, giảm nhiệt độ xưởng 4°C và đạt tiêu chuẩn sản xuất xanh.
+              </p>
+              <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+                <div>
+                  <span class="font-label text-label-sm text-outline block">Công suất</span>
+                  <span class="font-headline text-title-md text-deep-navy tabular-nums">95 kWp</span>
+                </div>
+                <div>
+                  <span class="font-label text-label-sm text-outline block">Sản lượng</span>
+                  <span class="font-headline text-title-md text-energy-blue tabular-nums">~12.800 kWh/tháng</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 7 -->
+          <article data-category="commercial" class="project-card rounded-md border border-outline-variant bg-surface-container-lowest overflow-hidden flex flex-col">
+            <div class="aspect-[16/10] overflow-hidden bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCPL-cvrxQnrOWhzBg-NR-m5Gc_A-MMDdeu5Fny2EuJ1PIP5lau0J09fs_ahWttgINYZnSBvKwMIOe-CAkG3eZSOY_8Sb9MjsHDVWRDFei8VPA-DJukYnmbyxNoiUeLngfM5f4MIoNjmyVzKiiJFLcSKn7wvx7VxLU_tkTE-6bAeCfhVmz98F5geP0Hd-CEPUxMrNoiJULIWzCnL1CZbMEaYRIwnrsjNS3EhKaRXwOjaWVs_6bCUIwDPtJPd1ePRV-w" alt="Hệ thống điện mặt trời showroom nội thất Long Biên Hà Nội" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-energy-blue uppercase">Thương mại · Hà Nội</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-outline tabular-nums">12/2025</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-deep-navy">Showroom Ô tô Long Biên</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant flex-1">
+                Cung cấp điện trực tiếp cho hệ thống chiếu sáng trưng bày và trạm sạc nhanh nội bộ tại khu vực Hà Nội.
+              </p>
+              <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+                <div>
+                  <span class="font-label text-label-sm text-outline block">Công suất</span>
+                  <span class="font-headline text-title-md text-deep-navy tabular-nums">35 kWp</span>
+                </div>
+                <div>
+                  <span class="font-label text-label-sm text-outline block">Sản lượng</span>
+                  <span class="font-headline text-title-md text-energy-blue tabular-nums">~4.100 kWh/tháng</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 8 -->
+          <article data-category="residential" class="project-card rounded-md border border-outline-variant bg-surface-container-lowest overflow-hidden flex flex-col">
+            <div class="aspect-[16/10] overflow-hidden bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrByvEix5il8TkYc783bdl-UQyJ6rYtZvuta6N_EByg6k29ol2zvno0oLb4td4epnzmDo_zYZR150MLiyQ-weAtZr9-GldOBwy2o86Ui-7ZYT5F3aclY3nPYP864pxv2XacGV6iBOXeyZWir1V9BNCZXKRIaBe3GuUZJ_GiW1HsLY2EgLK_vJklOMBqKjOZVcVjjfDxllHrAWrsdgHMJbIEPZURBM3GYMJcM9gt-7dkBfDQG3xgKGYdaMrwx1MLnqSFjKw" alt="Hệ thống điện mặt trời nhà cấp 4 mái Thái Cần Thơ" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-energy-blue uppercase">Hộ gia đình · Cần Thơ</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-outline tabular-nums">11/2025</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-deep-navy">Nhà vườn mái Thái Ninh Kiều</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant flex-1">
+                Thiết kế áp mái ngói đồng bộ với kiến trúc nhà vườn miền Tây, cắt giảm 75% chi phí điện sinh hoạt hàng tháng.
+              </p>
+              <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+                <div>
+                  <span class="font-label text-label-sm text-outline block">Công suất</span>
+                  <span class="font-headline text-title-md text-deep-navy tabular-nums">6 kWp</span>
+                </div>
+                <div>
+                  <span class="font-label text-label-sm text-outline block">Tiết kiệm</span>
+                  <span class="font-headline text-title-md text-energy-blue tabular-nums">~2,3 triệu/tháng</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 9 -->
+          <article data-category="commercial" class="project-card rounded-md border border-outline-variant bg-surface-container-lowest overflow-hidden flex flex-col">
+            <div class="aspect-[16/10] overflow-hidden bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDLl55KtJOs_vWEg5gsFh-2EmNqlhCOTS6-rHC9QFkrmnjqCx3_FTTjAKjANH5fIN4lAeVZnHmtXHrDJ8VC-Izw2SxUwckjp4BQjbw_XPrkiICEfqZIMtW9zZpjbcQoBePRtMQ-4SHapf6wHImFi_ZB7FXlPKr-M7cdzRKKo8NxhVN2YXuAMH-upMZs3YVyaTweGT_L3FqTzhU46bBXYUZv1kVgBWNVqrRpb7jZKWcNAnEGemtvi8BTNm2cXttj-KM" alt="Hệ thống điện mặt trời khách sạn ven biển Nha Trang" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-energy-blue uppercase">Khách sạn · Nha Trang</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-outline tabular-nums">10/2025</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-deep-navy">Khách sạn Boutique Trần Phú</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant flex-1">
+                Kết hợp mái che năng lượng mặt trời tầng thượng giúp che nắng khu vực hồ bơi và cấp điện cho hệ thống nước nóng trung tâm.
+              </p>
+              <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+                <div>
+                  <span class="font-label text-label-sm text-outline block">Công suất</span>
+                  <span class="font-headline text-title-md text-deep-navy tabular-nums">30 kWp</span>
+                </div>
+                <div>
+                  <span class="font-label text-label-sm text-outline block">Tiết kiệm</span>
+                  <span class="font-headline text-title-md text-energy-blue tabular-nums">~11,5 triệu/tháng</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 10 -->
+          <article data-category="factory" class="project-card rounded-md border border-outline-variant bg-surface-container-lowest overflow-hidden flex flex-col">
+            <div class="aspect-[16/10] overflow-hidden bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCkGHzZOPKu8BfM87pI2Vkn7gVRjHSvHvMT61xaKl9lSOMCT7dzkMd2FJaCjr0RbRlUTBKmyJEIt-my2kpIqAEJHbMZD_2PR-WMNFLuCGBlQwb_wRJPTGH3i-e-QBYzQqJIBA1fKf9m1ji07vTHQc_wqBfoGvoQzm7KWgAfCT605uKDcFVmYUbhIomXT_1FYohs3LmNQuTLPTB3flaak5npKXu454dz4dxJ0dPsIa6-K5VdKI_T6XY42iefa7P10OrVgA" alt="Hệ thống điện mặt trời xưởng may xuất khẩu Bắc Ninh" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-energy-blue uppercase">Nhà xưởng · Bắc Ninh</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-outline tabular-nums">09/2025</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-deep-navy">Xưởng may xuất khẩu Từ Sơn</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant flex-1">
+                Hệ thống 80 kWp đáp ứng chứng nhận năng lượng tái tạo cho đơn hàng xuất khẩu châu Âu và giảm tải điều hòa xưởng may.
+              </p>
+              <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+                <div>
+                  <span class="font-label text-label-sm text-outline block">Công suất</span>
+                  <span class="font-headline text-title-md text-deep-navy tabular-nums">80 kWp</span>
+                </div>
+                <div>
+                  <span class="font-label text-label-sm text-outline block">Hiệu quả</span>
+                  <span class="font-headline text-title-md text-energy-blue tabular-nums">Giảm 38% hóa đơn</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 11 -->
+          <article data-category="residential" class="project-card rounded-md border border-outline-variant bg-surface-container-lowest overflow-hidden flex flex-col">
+            <div class="aspect-[16/10] overflow-hidden bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBQcoRFK9DQN59PExKpq-lJGN9oKIHuHrjj896jgIAMQf-lQSIrDAJiRPADOSg5xdYOFvoIa06BChHpm991OOiHSfvM04MvPgIjCCHUZBr_Bpuo3H-IQxb8CTIWso4C46lw2MILp5QFm91rkdXcjUJNJUlJg_2m2Ow2U0ym_EXnJYHFyS43LGk3ykv0qt-XnQlcwjbOGwmJILsx9YR-kivbfEseYwpU0cKrpGrs17xKtccXv-RJo-XDpjb2wY-YpegH_3Q2tTY" alt="Hệ thống điện mặt trời nhà phố Bình Thạnh TP.HCM" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-energy-blue uppercase">Hộ gia đình · TP.HCM</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-outline tabular-nums">08/2025</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-deep-navy">Nhà ống 3 tầng Bình Thạnh</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant flex-1">
+                Khung giàn thép mạ kẽm trên sân thượng vừa tạo mái che sân phơi, vừa sản xuất điện ổn định cho gia đình 5 người.
+              </p>
+              <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+                <div>
+                  <span class="font-label text-label-sm text-outline block">Công suất</span>
+                  <span class="font-headline text-title-md text-deep-navy tabular-nums">10 kWp</span>
+                </div>
+                <div>
+                  <span class="font-label text-label-sm text-outline block">Tiết kiệm</span>
+                  <span class="font-headline text-title-md text-energy-blue tabular-nums">~3,9 triệu/tháng</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03 — FEATURED CASE STUDY BREAKDOWN -->
+    <section class="relative bg-deep-navy text-on-secondary py-section-lg overflow-hidden">
+      <div class="relative z-10 max-w-7xl mx-auto px-gutter-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-solar-yellow uppercase">Hồ sơ công trình tiêu biểu</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-secondary">
+              Xưởng cơ khí Tân Uyên — 120 kWp.
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-dark-muted text-pretty">
+              Doanh nghiệp vận hành 20 máy phay CNC từ 7h30 đến 17h00 mỗi ngày, chịu chi phí điện giờ cao điểm cao. Nhật Quang đã thiết kế hệ hòa lưới bám tải gồm 208 tấm pin công suất 580 Wp và biến tần 110 kW, thi công hoàn thiện trong 14 ngày không gián đoạn sản xuất.
+            </p>
+            <div class="grid grid-cols-3 gap-gutter-md pt-gutter-md border-t border-outline-dark">
+              <div>
+                <p class="font-display text-headline-md text-solar-yellow tabular-nums">16.200</p>
+                <p class="font-body text-body-sm text-on-surface-dark-muted">kWh/tháng thực tế</p>
+              </div>
+              <div>
+                <p class="font-display text-headline-md text-solar-green tabular-nums">42%</p>
+                <p class="font-body text-body-sm text-on-surface-dark-muted">Giảm tiền điện</p>
+              </div>
+              <div>
+                <p class="font-display text-headline-md text-on-secondary tabular-nums">3,8 năm</p>
+                <p class="font-body text-body-sm text-on-surface-dark-muted">Hoàn vốn dự kiến</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 rounded-md overflow-hidden border border-outline-dark bg-surface-dark-elevated aspect-[16/10]">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCf7-fYqDrkWO7Wt-bb3d4mzPtGe2K7a9Nlz4YvdRu-NA3EVPTBlcRb3LJ2xI21Pac_w2dGKGwS2PAzFgyN8A0aUQBqo9qV17Ir383l-iFSsINd9GxPQ1fJNoDM9qwbDgnVjgpuq61uBaAq-Qrb2zAfi91tesMOsO9RRlFWtfwTs0rc8i4ZZrBJFdg8NowzwcauKXxfLsJkMb9VbwXJ9q8Rpj0qoU-SMvqlX4ci3l6nbOSiwtAV5W6_WVFnNXnXKzkoRy6Y" alt="Toàn cảnh hệ thống điện mặt trời 120 kWp tại xưởng cơ khí Tân Uyên" class="w-full h-full object-cover">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04 — CTA BANNER -->
+    <section class="relative bg-deep-navy text-on-secondary py-section-lg overflow-hidden border-t border-outline-dark">
+      <div class="absolute inset-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAU_jTWg7DAm8z8K3FWwdI6a9mopxIXzf0TJJ6UXg780UDyOIK_4va7xzjyJd9pxFptoZ5JDjhQOuSNfdD0D56x7VRBBP9Ng5mqpaSkmxRxCFXmkiyAwlegAo-6gYRDa2HnbRxb9Yny301FSPhgoQ7qbwA-6CkAl4-zdPE6KHMRvUASdmVT6HH8TTTEPh3S94xyYukTDgpeKAjuuGbBXpP0YcsSjiYZZd6VZaAGGFPqbmeIX017DaYRZDo" alt="Công trình điện mặt trời lúc hoàng hôn" class="w-full h-full object-cover opacity-35">
+        <div class="absolute inset-0 bg-deep-navy/75"></div>
+      </div>
+
+      <div class="relative z-10 max-w-4xl mx-auto px-gutter-xl text-center flex flex-col items-center gap-gutter-lg">
+        <h2 data-design-text-token="display-md" class="font-display text-display-md text-on-secondary text-balance">
+          Muốn triển khai công trình tương tự cho mái nhà hoặc nhà xưởng?
+        </h2>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-dark-muted max-w-2xl text-pretty">
+          Ước tính nhanh công suất phù hợp hoặc đặt lịch kỹ sư Nhật Quang khảo sát thực tế hoàn toàn miễn phí.
+        </p>
+        <div class="flex flex-wrap items-center justify-center gap-gutter-md">
+          <a href="../giai-phap/GiaiPhap.html#cong-cu-uoc-tinh" class="btn-energy inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-deep-navy hover:text-solar-yellow transition-colors duration-state-change">
+            <span class="relative z-10" data-design-text-token="label-lg">Ước tính công suất ngay</span>
+          <svg class="pointer-events-none absolute inset-0 w-full h-full z-10" viewBox="0 0 200 48" fill="none" preserveAspectRatio="none" aria-hidden="true"><path d="M2 10 L10 2 H188 L198 12" stroke="#E9B84D" stroke-width="1.5" vector-effect="non-scaling-stroke" class="btn-circuit-line"></path><path d="M198 38 L190 46 H12 L2 36" stroke="#2878A5" stroke-width="1.5" vector-effect="non-scaling-stroke" class="btn-circuit-line"></path><circle cx="198" cy="12" r="2.2" fill="#E9B84D" class="btn-circuit-node"></circle><circle cx="2" cy="36" r="2.2" fill="#2878A5" class="btn-circuit-node"></circle></svg>
+        </a>
+          <a href="../homepage-desktop/NovaSolarHomepage.html#tu-van" class="btn-energy inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded border border-on-secondary/40 bg-deep-navy/60 text-on-secondary font-label text-label-lg hover:bg-deep-navy hover:text-solar-yellow hover:border-energy-blue transition-colors duration-state-change">
+            <span class="relative z-10" data-design-text-token="label-lg">Đặt lịch khảo sát</span>
+          <svg class="pointer-events-none absolute inset-0 w-full h-full z-10" viewBox="0 0 200 48" fill="none" preserveAspectRatio="none" aria-hidden="true"><path d="M2 10 L10 2 H188 L198 12" stroke="#E9B84D" stroke-width="1.5" vector-effect="non-scaling-stroke" class="btn-circuit-line"></path><path d="M198 38 L190 46 H12 L2 36" stroke="#2878A5" stroke-width="1.5" vector-effect="non-scaling-stroke" class="btn-circuit-line"></path><circle cx="198" cy="12" r="2.2" fill="#E9B84D" class="btn-circuit-node"></circle><circle cx="2" cy="36" r="2.2" fill="#2878A5" class="btn-circuit-node"></circle></svg>
+        </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SHARED FOOTER -->
+  <footer class="bg-deep-navy text-on-secondary pt-section-md pb-section-sm border-t border-outline-dark">
+    <div class="max-w-7xl mx-auto px-gutter-xl">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-xl pb-section-sm border-b border-outline-dark">
+        <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+          <a href="../homepage-desktop/NovaSolarHomepage.html" class="flex items-center gap-gutter-sm">
+            <svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true" class="shrink-0">
+          <rect x="2" y="2" width="11" height="11" rx="1.5" fill="#E9B84D"></rect>
+          <rect x="15" y="2" width="11" height="11" rx="1.5" fill="#2878A5"></rect>
+          <rect x="2" y="15" width="11" height="11" rx="1.5" fill="#2878A5"></rect>
+          <rect x="15" y="15" width="11" height="11" rx="1.5" fill="#F6F7F3"></rect>
+        </svg>
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg">NHẬT QUANG</span>
+          </a>
+          <p class="font-body text-body-sm text-on-surface-dark-muted max-w-xs">
+            Đơn vị tư vấn, thiết kế và thi công hệ thống điện mặt trời &amp; lưu trữ năng lượng cho hộ gia đình và doanh nghiệp tại Việt Nam.
+          </p>
+          <div class="flex items-center gap-gutter-md pt-gutter-xs">
+            <a href="#zalo" class="font-label text-label-md text-solar-yellow hover:underline">Zalo</a>
+            <a href="#facebook" class="font-label text-label-md text-on-surface-dark-muted hover:text-on-secondary">Facebook</a>
+            <a href="#linkedin" class="font-label text-label-md text-on-surface-dark-muted hover:text-on-secondary">LinkedIn</a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+          <h4 data-design-text-token="label-md" class="font-label text-label-md text-on-secondary uppercase mb-1">Điều hướng</h4>
+          <a href="../homepage-desktop/NovaSolarHomepage.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-secondary">Trang chủ</a>
+          <a href="../ve-chung-toi/VeChungToi.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-secondary">Về chúng tôi</a>
+          <a href="../giai-phap/GiaiPhap.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-secondary">Giải pháp</a>
+          <a href="#" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-secondary">Dự án</a>
+          <a href="../uoc-tinh-nang-luong/UocTinhNangLuong.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-secondary">Ước tính</a>
+        </div>
+
+        <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+          <h4 data-design-text-token="label-md" class="font-label text-label-md text-on-secondary uppercase mb-1">Giải pháp</h4>
+          <a href="../giai-phap/GiaiPhap.html#goi-giai-phap" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-secondary">Điện mặt trời hộ gia đình</a>
+          <a href="../giai-phap/GiaiPhap.html#goi-giai-phap" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-secondary">Điện mặt trời nhà xưởng</a>
+          <a href="../giai-phap/GiaiPhap.html#goi-giai-phap" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-secondary">Hệ thống lưu trữ BESS</a>
+          <a href="../giai-phap/GiaiPhap.html#cong-cu-uoc-tinh" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-secondary">Ước tính năng lượng</a>
+        </div>
+
+        <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+          <h4 data-design-text-token="label-md" class="font-label text-label-md text-on-secondary uppercase mb-1">Liên hệ</h4>
+          <p class="font-body text-body-sm text-on-surface-dark-muted">Tòa nhà Nhật Quang, TP. Thủ Đức, TP. Hồ Chí Minh</p>
+          <p class="font-label text-label-md text-on-secondary tabular-nums">Hotline: 1900 0000 (Mẫu)</p>
+          <p class="font-body text-body-sm text-on-surface-dark-muted">lienhe@nhatquang.vn</p>
+        </div>
+      </div>
+
+      <div class="pt-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md font-body text-body-sm text-on-surface-dark-muted">
+        <p>© 2026 CÔNG TY ĐIỆN MẶT TRỜI NHẬT QUANG (Tên mẫu). Mọi quyền được bảo lưu.</p>
+        <p>GPKD số: 03XXXXXXXX (Thông tin mẫu)</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const filterBtns = document.querySelectorAll('.proj-filter-btn');
+      const projectCards = document.querySelectorAll('.project-card');
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const filter = btn.dataset.filter;
+
+          filterBtns.forEach((b) => {
+            if (b === btn) {
+              b.classList.remove('bg-surface-container-lowest', 'text-deep-navy', 'border-outline-variant');
+              b.classList.add('bg-primary', 'text-on-primary', 'border-energy-blue');
+            } else {
+              b.classList.remove('bg-primary', 'text-on-primary', 'border-energy-blue');
+              b.classList.add('bg-surface-container-lowest', 'text-deep-navy', 'border-outline-variant');
+            }
+          });
+
+          projectCards.forEach((card) => {
+            if (filter === 'all' || card.dataset.category === filter) {
+              card.hidden = false;
+            } else {
+              card.hidden = true;
+            }
+          });
+        });
+      });
+    })();
+  </script>
+
+  <!-- PAGE TOP BUTTON -->
+  <a href="#top" onclick="window.scrollTo({ top: 0, behavior: &#39;smooth&#39; }); return false;" aria-label="Lên đầu trang" class="fixed bottom-6 right-6 z-40 w-12 h-12 rounded-full bg-primary text-on-primary border border-on-primary/20 shadow-lg flex items-center justify-center hover:bg-deep-navy transition-colors duration-state-change">
+    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_upward</span>
+  </a>
+
+
+</body></html>
